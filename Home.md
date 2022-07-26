@@ -1,0 +1,1 @@
+Welcome to the BRIGHT-FRANKINSTEIN-PROTOCOL wiki!
